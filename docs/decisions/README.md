@@ -28,6 +28,8 @@ applicability of engineering decisions, precedence, and record conventions.
   configurable Utility Belt execution strategies for multi-event propagation.
 - [0007](0007-transport-channel-abstraction.md): define Transport Channel
   responsibilities, logical flow boundaries, and delivery guarantees.
+- [0008](0008-gateway-abstraction.md): define Gateway responsibilities,
+  construction, execution boundaries, and lifecycle separation.
 
 ## Propose a decision
 
