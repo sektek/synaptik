@@ -30,6 +30,8 @@ applicability of engineering decisions, precedence, and record conventions.
   responsibilities, logical flow boundaries, and delivery guarantees.
 - [0008](0008-gateway-abstraction.md): define Gateway responsibilities,
   construction, execution boundaries, and lifecycle separation.
+- [0009](0009-transport-gateway-abstraction.md): define Transport Gateway
+  responsibilities, flow boundaries, and receipt semantics.
 
 ## Propose a decision
 
