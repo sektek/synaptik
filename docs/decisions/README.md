@@ -16,6 +16,10 @@ applicability of engineering decisions, precedence, and record conventions.
 - [0001](0001-event-handler-abstraction.md): define the EventHandler
   abstraction and the handling semantics of Endpoints, Channels, and
   Processors.
+- [0002](0002-event-handler-failure-propagation.md): define failure propagation
+  and explicit error handling.
+- [0003](0003-component-event-emission.md): define component-level observation
+  through Node.js-compatible event emission.
 
 ## Propose a decision
 
