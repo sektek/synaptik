@@ -20,6 +20,18 @@ the decision it supersedes.
 Synaptik decisions do not modify the applicability of engineering decisions
 to other SEKTEK projects.
 
+## Foundational abstractions
+
+Synaptik builds upon the foundational abstractions provided by
+[Utility Belt](https://github.com/sektek/utility-belt).
+
+The applicable [Utility Belt decision records](https://github.com/sektek/utility-belt/tree/main/docs/decisions)
+govern the adoption, implementation, and extension of those abstractions
+within Synaptik.
+
+Utility Belt decisions do not independently establish engineering requirements
+outside the scope of those abstractions.
+
 ## Decision records
 
 Architectural decision records (ADRs) and engineering decision records (EDRs)
