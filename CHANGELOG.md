@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.5.4](https://github.com/sektek/synaptik/compare/v0.5.3...v0.5.4) (2026-12-06)
+
+### Bug Fixes
+
+* **deps:** update @sektek/utility-belt to ^0.4.9 ([#64](https://github.com/sektek/synaptik/issues/64)) ([9e53c09](https://github.com/sektek/synaptik/commit/9e53c090cbe50372a366f32b9ab95f4116f0e59b))
+
 ## [0.5.3](https://github.com/sektek/synaptik/compare/v0.5.2...v0.5.3) (2026-12-05)
 
 ### Bug Fixes
