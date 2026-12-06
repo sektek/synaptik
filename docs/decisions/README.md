@@ -22,6 +22,8 @@ applicability of engineering decisions, precedence, and record conventions.
   through Node.js-compatible event emission.
 - [0004](0004-event-emitter3-for-component-event-emission.md): standardize
   EventEmitter3 for portable component event emission.
+- [0005](0005-channel-abstraction.md): define Channel responsibilities,
+  composition, destinations, and execution semantics.
 
 ## Propose a decision
 
