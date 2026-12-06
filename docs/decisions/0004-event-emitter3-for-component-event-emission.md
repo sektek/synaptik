@@ -1,7 +1,7 @@
 ---
 title: EventEmitter3 for Component Event Emission
 type: edr
-status: proposed
+status: accepted
 date: 2026-12-06
 tags:
   - event-emission
