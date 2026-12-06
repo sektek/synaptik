@@ -35,7 +35,3 @@ Each decision record includes `title`, `type`, `status`, `date`, and
 This document establishes the scope and conventions of the decision records.
 It is not itself an ADR or EDR. Number 0000 is reserved for this document;
 decision records begin at 0001.
-
-## Decisions
-
-- [0001 — EventHandler Abstraction](0001-event-handler-abstraction.md)
