@@ -79,10 +79,6 @@ contracts to be shared with other components.
 
 ## Alternatives considered
 
-Requiring a common Gateway runtime interface would impose shared operations
-on components whose initiation mechanisms may differ, or duplicate existing
-component lifecycle contracts.
-
 Restricting Gateways to external event sources would exclude components that
 originate events internally despite their equivalent role in initiating flows.
 
