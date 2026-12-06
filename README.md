@@ -90,6 +90,8 @@ Check the adapter package for its installation instructions and supported capabi
 
 The [component and API reference](docs/reference.md) preserves detailed behavior, lifecycle events, defaults, concurrency and batching, lineage, request/reply caveats, and additional examples.
 
+The [decision records](docs/decisions/README.md) document Synaptik's architectural and engineering decisions and their relationship to SEKTEK engineering decisions.
+
 ## License
 
 MIT
