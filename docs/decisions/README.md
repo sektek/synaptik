@@ -24,6 +24,8 @@ applicability of engineering decisions, precedence, and record conventions.
   EventEmitter3 for portable component event emission.
 - [0005](0005-channel-abstraction.md): define Channel responsibilities,
   composition, destinations, and execution semantics.
+- [0006](0006-execution-strategies-for-event-propagation.md): require
+  configurable Utility Belt execution strategies for multi-event propagation.
 
 ## Propose a decision
 
