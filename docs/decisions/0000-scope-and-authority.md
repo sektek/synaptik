@@ -1,0 +1,41 @@
+---
+title: Scope and Authority
+---
+
+# Scope and Authority
+
+The decision records in this directory extend the engineering decisions
+contained in [sektek/engineering](https://github.com/sektek/engineering).
+
+## Scope
+
+SEKTEK engineering decisions apply to Synaptik unless explicitly superseded
+within the applicable scope.
+
+Synaptik decision records may extend, refine, or supersede those decisions
+within the scope of Synaptik. A superseding decision must explicitly reference
+the decision it supersedes.
+
+Synaptik decisions do not modify the applicability of engineering decisions
+to other SEKTEK projects.
+
+## Decision records
+
+Architectural decision records (ADRs) and engineering decision records (EDRs)
+share a single numbering sequence. Record the decision type in the YAML
+front matter using the `type` field with a value of `adr` or `edr`.
+
+Use filenames of the form `NNNN-short-description.md`, with four digits and
+lowercase words separated by hyphens. Assign the next available number when
+creating a decision record.
+
+Each decision record includes `title`, `type`, `status`, `date`, and
+`tags` in its YAML front matter.
+
+This document establishes the scope and conventions of the decision records.
+It is not itself an ADR or EDR. Number 0000 is reserved for this document;
+decision records begin at 0001.
+
+## Decisions
+
+- [0001 — EventHandler Abstraction](0001-event-handler-abstraction.md)
