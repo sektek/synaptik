@@ -1,7 +1,7 @@
 ---
 title: Component Event Emission
 type: adr
-status: proposed
+status: accepted
 date: 2026-12-06
 tags:
   - observability
