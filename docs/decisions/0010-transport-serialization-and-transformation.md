@@ -62,7 +62,8 @@ systems through composition.
 
 ## Consequences
 
-- Consumers can customize message encoding independently of event mapping.
+- Consumers can customize serialization and deserialization independently
+  of event transformation.
 - Default behavior remains available when only one responsibility is
   customized.
 - Transport implementations must expose appropriate configuration points
@@ -78,12 +79,15 @@ only the encoding or event mapping needs to change.
 
 ## Implementation guidance
 
-For an SQS Gateway, replacing JSON deserialization with Protocol Buffers
-deserialization must not require replacing the transformation responsible
-for constructing a Synaptik event from an SQS message.
+For a Transport Gateway, replacing JSON deserialization with another
+deserialization format must not require replacing the transformation
+responsible for constructing a Synaptik event, provided the deserialized
+data satisfies the transformation's input contract.
 
-Similarly, an SQS Channel must allow consumers to customize message body
-serialization without reimplementing the construction of the SQS message.
+Similarly, a Transport Channel must allow consumers to customize message
+body serialization without reimplementing the transformation responsible
+for constructing the transport message, provided the serialized
+representation is supported by the transport.
 
 These examples illustrate independent customization rather than prescribe
 a specific implementation. This decision does not mandate interface names,
