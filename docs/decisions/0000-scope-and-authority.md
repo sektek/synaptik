@@ -9,8 +9,9 @@ contained in [sektek/engineering](https://github.com/sektek/engineering).
 
 ## Scope
 
-SEKTEK engineering decisions apply to Synaptik unless explicitly superseded
-within the applicable scope.
+Both [general engineering decisions](https://github.com/sektek/engineering)
+and [TypeScript engineering decisions](https://github.com/sektek/engineering/tree/main/typescript)
+apply to Synaptik unless explicitly superseded within the applicable scope.
 
 Synaptik decision records may extend, refine, or supersede those decisions
 within the scope of Synaptik. A superseding decision must explicitly reference
