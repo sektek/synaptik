@@ -20,6 +20,8 @@ applicability of engineering decisions, precedence, and record conventions.
   and explicit error handling.
 - [0003](0003-component-event-emission.md): define component-level observation
   through Node.js-compatible event emission.
+- [0004](0004-event-emitter3-for-component-event-emission.md): standardize
+  EventEmitter3 for portable component event emission.
 
 ## Propose a decision
 
