@@ -26,6 +26,8 @@ applicability of engineering decisions, precedence, and record conventions.
   composition, destinations, and execution semantics.
 - [0006](0006-execution-strategies-for-event-propagation.md): require
   configurable Utility Belt execution strategies for multi-event propagation.
+- [0007](0007-transport-channel-abstraction.md): define Transport Channel
+  responsibilities, logical flow boundaries, and delivery guarantees.
 
 ## Propose a decision
 
