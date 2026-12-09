@@ -32,6 +32,8 @@ applicability of engineering decisions, precedence, and record conventions.
   responsibilities, flow boundaries, and receipt semantics.
 - [0009](0009-transport-serialization-and-transformation.md): require
   independently configurable transport serialization and transformation.
+- [0010](0010-transport-component-lifecycle.md): define transport lifecycle
+  requirements, resource ownership, and shutdown responsibilities.
 
 ## Propose a decision
 
