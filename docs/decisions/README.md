@@ -20,19 +20,17 @@ applicability of engineering decisions, precedence, and record conventions.
   and explicit error handling.
 - [0003](0003-component-event-emission.md): define component-level observation
   through Node.js-compatible event emission.
-- [0004](0004-event-emitter3-for-component-event-emission.md): standardize
-  EventEmitter3 for portable component event emission.
-- [0005](0005-channel-abstraction.md): define Channel responsibilities,
+- [0004](0004-channel-abstraction.md): define Channel responsibilities,
   composition, destinations, and execution semantics.
-- [0006](0006-execution-strategies-for-event-propagation.md): require
+- [0005](0005-execution-strategies-for-event-propagation.md): require
   configurable Utility Belt execution strategies for multi-event propagation.
-- [0007](0007-transport-channel-abstraction.md): define Transport Channel
+- [0006](0006-transport-channel-abstraction.md): define Transport Channel
   responsibilities, logical flow boundaries, and delivery guarantees.
-- [0008](0008-gateway-abstraction.md): define Gateway responsibilities,
+- [0007](0007-gateway-abstraction.md): define Gateway responsibilities,
   construction, execution boundaries, and lifecycle separation.
-- [0009](0009-transport-gateway-abstraction.md): define Transport Gateway
+- [0008](0008-transport-gateway-abstraction.md): define Transport Gateway
   responsibilities, flow boundaries, and receipt semantics.
-- [0010](0010-transport-serialization-and-transformation.md): require
+- [0009](0009-transport-serialization-and-transformation.md): require
   independently configurable transport serialization and transformation.
 
 ## Propose a decision
