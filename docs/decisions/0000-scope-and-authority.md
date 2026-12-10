@@ -9,8 +9,9 @@ contained in [sektek/engineering](https://github.com/sektek/engineering).
 
 ## Scope
 
-SEKTEK engineering decisions apply to Synaptik unless explicitly superseded
-within the applicable scope.
+Both [general engineering decisions](https://github.com/sektek/engineering)
+and [TypeScript engineering decisions](https://github.com/sektek/engineering/tree/main/typescript)
+apply to Synaptik unless explicitly superseded within the applicable scope.
 
 Synaptik decision records may extend, refine, or supersede those decisions
 within the scope of Synaptik. A superseding decision must explicitly reference
@@ -18,6 +19,18 @@ the decision it supersedes.
 
 Synaptik decisions do not modify the applicability of engineering decisions
 to other SEKTEK projects.
+
+## Foundational abstractions
+
+Synaptik builds upon the foundational abstractions provided by
+[Utility Belt](https://github.com/sektek/utility-belt).
+
+The applicable [Utility Belt decision records](https://github.com/sektek/utility-belt/tree/main/docs/decisions)
+govern the adoption, implementation, and extension of those abstractions
+within Synaptik.
+
+Utility Belt decisions do not independently establish engineering requirements
+outside the scope of those abstractions.
 
 ## Decision records
 

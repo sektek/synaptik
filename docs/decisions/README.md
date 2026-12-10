@@ -16,6 +16,28 @@ applicability of engineering decisions, precedence, and record conventions.
 - [0001](0001-event-handler-abstraction.md): define the EventHandler
   abstraction and the handling semantics of Endpoints, Channels, and
   Processors.
+- [0002](0002-event-handler-failure-propagation.md): define failure propagation
+  and explicit error handling.
+- [0003](0003-component-event-emission.md): define component-level observation
+  through Node.js-compatible event emission.
+- [0004](0004-channel-abstraction.md): define Channel responsibilities,
+  composition, destinations, and execution semantics.
+- [0005](0005-execution-strategies-for-event-propagation.md): require
+  configurable Utility Belt execution strategies for multi-event propagation.
+- [0006](0006-transport-channel-abstraction.md): define Transport Channel
+  responsibilities, logical flow boundaries, and delivery guarantees.
+- [0007](0007-gateway-abstraction.md): define Gateway responsibilities,
+  construction, execution boundaries, and lifecycle separation.
+- [0008](0008-transport-gateway-abstraction.md): define Transport Gateway
+  responsibilities, flow boundaries, and receipt semantics.
+- [0009](0009-transport-serialization-and-transformation.md): require
+  independently configurable transport serialization and transformation.
+- [0010](0010-transport-component-lifecycle.md): define transport lifecycle
+  requirements, resource ownership, and shutdown responsibilities.
+- [0011](0011-synaptik-event-observability.md): define canonical event
+  notification contracts and their reuse and specialization.
+- [0012](0012-transport-operation-observability.md): define transport-specific
+  notification contracts and their relationship to Synaptik event notifications.
 
 ## Propose a decision
 
