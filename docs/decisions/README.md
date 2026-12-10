@@ -36,6 +36,8 @@ applicability of engineering decisions, precedence, and record conventions.
   requirements, resource ownership, and shutdown responsibilities.
 - [0011](0011-synaptik-event-observability.md): define canonical event
   notification contracts and their reuse and specialization.
+- [0012](0012-transport-operation-observability.md): define transport-specific
+  notification contracts and their relationship to Synaptik event notifications.
 
 ## Propose a decision
 
