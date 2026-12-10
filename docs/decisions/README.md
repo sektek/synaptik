@@ -34,6 +34,8 @@ applicability of engineering decisions, precedence, and record conventions.
   independently configurable transport serialization and transformation.
 - [0010](0010-transport-component-lifecycle.md): define transport lifecycle
   requirements, resource ownership, and shutdown responsibilities.
+- [0011](0011-synaptik-event-observability.md): define canonical event
+  notification contracts and their reuse and specialization.
 
 ## Propose a decision
 
