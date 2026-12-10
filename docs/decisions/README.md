@@ -38,8 +38,6 @@ applicability of engineering decisions, precedence, and record conventions.
   notification contracts and their reuse and specialization.
 - [0012](0012-transport-operation-observability.md): define transport-specific
   notification contracts and their relationship to Synaptik event notifications.
-- [0013](0013-transport-delivery-and-receipt-semantics.md): preserve native
-  transport semantics and distinguish deferred acceptance from delivery.
 
 ## Propose a decision
 
