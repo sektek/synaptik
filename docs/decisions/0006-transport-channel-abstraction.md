@@ -68,8 +68,12 @@ or completion of delivery.
 Where applicable, blocking and non-blocking delivery must be independently
 configurable from batching behavior.
 
-Transport Channels should leverage native transport retry capabilities rather
-than independently reimplementing equivalent behavior.
+Transport Channels must allow consumers to utilize the native retry
+capabilities of the underlying transport where available.
+
+Additional retry and recovery mechanisms may be provided independently of
+native transport capabilities. These mechanisms must not prevent consumers
+from utilizing native transport capabilities.
 
 ## Rationale
 
