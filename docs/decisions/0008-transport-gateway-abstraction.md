@@ -60,8 +60,12 @@ Where the transport supports acknowledgement, rejection, or redelivery,
 the Gateway must define and document how successful and failed event
 propagation affect those operations.
 
-Transport Gateways should leverage native transport retry and redelivery
-capabilities rather than independently reimplementing equivalent behavior.
+Transport Gateways must allow consumers to utilize the native retry and
+redelivery capabilities of the underlying transport where available.
+
+Additional retry and recovery mechanisms may be provided independently of
+native transport capabilities. These mechanisms must not prevent consumers
+from utilizing native transport capabilities.
 
 The outcome of event processing must remain distinct from the outcome of
 associated transport operations.
