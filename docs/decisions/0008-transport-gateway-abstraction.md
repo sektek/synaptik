@@ -35,7 +35,7 @@ contracts.
 - Receive messages according to the supported transport semantics.
 - Translate received messages into Synaptik events when required.
 - Allow independently variable behaviors, such as deserialization,
-  transformation, and receipt policies, to be independently configured
+  transformation, acknowledgement, rejection, and recovery policies, to be independently configured
   where applicable.
 - Provide sensible defaults wherever possible.
 - Expose observable transport operations through component event emission.
@@ -59,6 +59,12 @@ propagation with the receipt semantics of the transport.
 Where the transport supports acknowledgement, rejection, or redelivery,
 the Gateway must define and document how successful and failed event
 propagation affect those operations.
+
+Transport Gateways should leverage native transport retry and redelivery
+capabilities rather than independently reimplementing equivalent behavior.
+
+The outcome of event processing must remain distinct from the outcome of
+associated transport operations.
 
 ## Rationale
 
@@ -88,6 +94,12 @@ requirements.
 Acknowledgement upon receipt and acknowledgement after successful propagation
 are both permissible where supported by the transport, provided their
 behavior is intentional and documented.
+
+A Gateway processing jobs may propagate failures to the underlying job
+execution mechanism, allowing that mechanism to manage retries.
+
+An HTTP Gateway may delegate response generation and failure handling to
+independently configurable components or the underlying HTTP framework.
 
 Specific acknowledgement policies, serialization and transformation
 requirements, and detailed lifecycle requirements are outside the scope
