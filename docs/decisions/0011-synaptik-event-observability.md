@@ -35,6 +35,10 @@ Components must:
 - Emit notifications at the point where the represented activity or outcome occurs.
 - Respect established execution and failure propagation boundaries.
 
+Acceptance for deferred delivery must not be represented as successful
+event delivery. Delivery notifications must represent actual delivery
+outcomes independently of when the invoking operation completes.
+
 Component specializations may extend canonical notification contracts with
 additional notifications representing their specialized responsibilities.
 
@@ -74,3 +78,8 @@ constructing a Synaptik event represents two distinct observable operations.
 
 A component must not report successful event processing based solely on
 successful receipt of a transport message.
+
+A batching Transport Channel may emit a notification such as `event:queued`
+when an event is accepted into a pending batch. A notification such as
+`event:delivered` represents successful delivery according to the configured
+delivery semantics, not acceptance into the batch.
