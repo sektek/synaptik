@@ -60,6 +60,21 @@ receipt by a consumer, or successful processing by a consumer.
 
 Each Transport Channel must document its delivery and completion guarantees.
 
+Acceptance of an event for deferred delivery must be distinguished from
+successful delivery of that event. Where delivery is deferred, the Channel
+must define whether completion of `send` represents acceptance for delivery
+or completion of delivery.
+
+Where applicable, blocking and non-blocking delivery must be independently
+configurable from batching behavior.
+
+Transport Channels must allow consumers to utilize the native retry
+capabilities of the underlying transport where available.
+
+Additional retry and recovery mechanisms may be provided independently of
+native transport capabilities. These mechanisms must not prevent consumers
+from utilizing native transport capabilities.
+
 ## Rationale
 
 Separating logical flow boundaries from infrastructure boundaries allows
@@ -99,5 +114,19 @@ composition model rather than prescribing specific wiring.
 Network transports may require serialization and destination resolution.
 Those behaviors should remain independently configurable where applicable.
 
-Batching, retries, timeouts, transport client management, and specific
-component event contracts are outside the scope of this decision.
+A broker publication may complete upon acceptance for publication or broker
+confirmation, depending on the configured delivery mechanism. Submission to
+a job queue may complete upon acceptance by the queue, independently of
+subsequent job execution.
+
+With blocking delivery, the invocation remains pending until the event's
+delivery outcome is known, allowing delivery failures to propagate to the
+caller. With non-blocking delivery, the invocation may complete upon
+acceptance for deferred delivery. Subsequent failures must be communicated
+according to the component's defined failure notification contract.
+
+Blocking delivery does not imply waiting for downstream event processing.
+
+Detailed batching behavior, retry policies, timeouts, transport client
+management, and specific component event contracts are outside the scope
+of this decision.

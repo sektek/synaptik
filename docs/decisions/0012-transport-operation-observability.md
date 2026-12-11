@@ -40,6 +40,11 @@ Transport components must:
 - Not imply guarantees beyond those provided by the represented transport
   operation.
 
+Successful event processing and successful completion of associated transport
+operations must be represented as distinct outcomes. A subsequent transport
+failure must not retroactively represent successful event processing as
+unsuccessful.
+
 Transport components using the same transport must share applicable transport
 notification contracts.
 
@@ -81,3 +86,7 @@ the transport message.
 
 A Transport Channel reporting successful publication must not imply that the
 published message has been received or processed by a consumer.
+
+If an HTTP Gateway successfully processes an event but subsequently fails
+to write the response, the response failure must not be represented as a
+failure of event processing.
