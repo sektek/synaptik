@@ -1,4 +1,4 @@
-# CLAUDE.md — @sektek/synaptik
+# @sektek/synaptik
 
 Core event-driven messaging library. Provides the `Event` type, channels, routers, request/reply, and HTTP pipeline integration. All other `synaptik-*` packages depend on this.
 
